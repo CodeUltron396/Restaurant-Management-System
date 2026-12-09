@@ -1,0 +1,6 @@
+U101|admin|admin@restaurant.com|admin123|Admin|Arthur Pendelton (Admin)|+1-555-0100
+U102|manager_alice|alice@restaurant.com|mgr123|Manager|Alice Thornton (Manager)|+1-555-0102
+U103|chef_gordon|gordon@restaurant.com|chef123|Chef|Chef Gordon Vance|+1-555-0103
+U104|chef_marco|marco@restaurant.com|chef123|Chef|Chef Marco Bellini|+1-555-0104
+U105|sarah_c|sarah.cole@example.com|cust123|Customer|Sarah Cole|+1-555-0105
+U106|david_k|david.kim@example.com|cust123|Customer|David Kim|+1-555-0106
