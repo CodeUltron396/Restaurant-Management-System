@@ -1,0 +1,12 @@
+M201|Truffle Tagliolini|Italian|Main Course|24.50|Handmade egg pasta with black winter truffle and butter sauce|Yes
+M202|Margherita Verace|Italian|Main Course|18.00|San Marzano tomatoes, buffalo mozzarella, and fresh basil|Yes
+M203|Tiramisu Tradizionale|Italian|Dessert|9.50|Savoiardi soaked in espresso with whipped mascarpone cream|Yes
+M204|Wagyu Beef Ramen|Japanese|Main Course|22.00|24-hour tonkotsu broth, seared A5 wagyu slice, ajitsuke tamago|Yes
+M205|Salmon Nigiri Set|Japanese|Appetizer|16.50|Six pieces of Scottish salmon over seasoned koshihikari rice|Yes
+M206|Matcha Mille Crepe|Japanese|Dessert|10.00|Twenty layered handmade crepes with Kyoto matcha pastry cream|Yes
+M207|Birria Tacos (3 pcs)|Mexican|Main Course|17.50|Braised beef short rib in corn tortillas with rich dipping consomme|Yes
+M208|Fresh Guacamole & Chips|Mexican|Appetizer|11.00|Hass avocado, pico de gallo, lime, and warm corn tortilla chips|Yes
+M209|Butter Chicken Delicacy|Indian|Main Course|20.50|Tender chicken simmered in creamy spiced tomato butter sauce|Yes
+M210|Garlic Butter Naan|Indian|Side|4.50|Clay oven baked flatbread brushed with roasted garlic butter|Yes
+M211|Classic Smash Burger|American|Main Course|16.00|Double dry-aged Angus beef patties, aged cheddar, secret sauce, fries|Yes
+M212|New York Cheesecake|American|Dessert|8.50|Vanilla bean cheesecake with wild berry compote|Yes
