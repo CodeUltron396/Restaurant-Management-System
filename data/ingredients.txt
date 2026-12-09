@@ -1,0 +1,4 @@
+ING401|U103|Chef Gordon Vance|Black Winter Truffle|500|grams|High|Approved|2026-09-29
+ING402|U103|Chef Gordon Vance|A5 Wagyu Beef Striploin|12|kg|High|Requested|2026-10-03
+ING403|U104|Chef Marco Bellini|San Marzano Canned Tomatoes|25|cans|Medium|Requested|2026-10-04
+ING404|U104|Chef Marco Bellini|Kyoto Uji Matcha Powder|2|kg|Low|Approved|2026-09-25
