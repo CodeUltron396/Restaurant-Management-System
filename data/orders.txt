@@ -1,0 +1,4 @@
+ORD301|U105|Sarah Cole|Chef Gordon Vance|Truffle Tagliolini:1:24.50;Tiramisu Tradizionale:1:9.50|34.00|Completed|2026-09-15 19:30
+ORD302|U106|David Kim|Chef Marco Bellini|Wagyu Beef Ramen:2:22.00;Salmon Nigiri Set:1:16.50|60.50|Completed|2026-09-28 13:15
+ORD303|U105|Sarah Cole|Chef Gordon Vance|Birria Tacos (3 pcs):1:17.50;Fresh Guacamole & Chips:1:11.00|28.50|In Progress|2026-10-02 20:00
+ORD304|U106|David Kim|Unassigned|Butter Chicken Delicacy:1:20.50;Garlic Butter Naan:2:4.50|29.50|Pending|2026-10-05 18:45
